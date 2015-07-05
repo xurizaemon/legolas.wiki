@@ -90,8 +90,6 @@ The entire debate - I view - could have been summarised to someone as this:
 
 “Quoted clause”
 
---
-
 “Comment”:This is arguably terribly unclear. This is unsupportive and unclear statutory language for a no software patent policy that was supposed to happen under the Bill.
 
 I am confident that with legolas, I would have been able to summarise the crucially important issue to someone. 
